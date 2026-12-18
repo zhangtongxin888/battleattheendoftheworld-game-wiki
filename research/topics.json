@@ -1,0 +1,54 @@
+{
+  "topics": [
+    {
+      "query": "Battle at the End of the World release date",
+      "priority": "high",
+      "url": "/release-date-and-platforms/"
+    },
+    {
+      "query": "Battle at the End of the World demo",
+      "priority": "high",
+      "url": "/demo-guide/"
+    },
+    {
+      "query": "Battle at the End of the World Effect Stones",
+      "priority": "high",
+      "url": "/effect-stones/"
+    },
+    {
+      "query": "Battle at the End of the World elemental synergies",
+      "priority": "high",
+      "url": "/elemental-synergies/"
+    },
+    {
+      "query": "Battle at the End of the World Root and Branch passives",
+      "priority": "high",
+      "url": "/character-progression/"
+    },
+    {
+      "query": "Battle at the End of the World weapons and loot",
+      "priority": "medium",
+      "url": "/weapons-armor-and-loot/"
+    },
+    {
+      "query": "Battle at the End of the World builds",
+      "priority": "medium",
+      "url": "/builds-and-playstyles/"
+    },
+    {
+      "query": "Battle at the End of the World controller support",
+      "priority": "medium",
+      "url": "/controls-and-accessibility/"
+    },
+    {
+      "query": "Battle at the End of the World system requirements",
+      "priority": "high",
+      "url": "/pc-requirements/"
+    },
+    {
+      "query": "Battle at the End of the World multiplayer",
+      "priority": "medium",
+      "url": "/faq/"
+    }
+  ]
+}

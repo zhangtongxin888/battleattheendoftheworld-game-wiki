@@ -1,0 +1,111 @@
+{
+  "name": "Battle at the End of the World Wiki",
+  "game": "Battle at the End of the World",
+  "platform": "Steam",
+  "base_url": "https://battleattheendoftheworld-game.wiki",
+  "lang": "en",
+  "updated": "2026-12-17",
+  "tagline": "Independent guide to Final Ending's dark-fantasy pixel action RPG: Effect Stones, Elemental Synergies, Root & Branch passives, Demo status, controls, and PC specs.",
+  "theme": {
+    "preset": "ink",
+    "colors": {
+      "accent": "#d03abd",
+      "accent_ink": "#ffffff",
+      "accent2": "#704ed6",
+      "link": "#dc6cce"
+    },
+    "fonts": {
+      "display": "cinzel",
+      "body": "inter"
+    }
+  },
+  "logo": "assets/steam/header.jpg",
+  "hero": {
+    "image": "assets/steam/ss-1.jpg",
+    "image_alt": "Battle at the End of the World dark-fantasy pixel action RPG combat scene",
+    "layout": "overlay",
+    "quote": "Customize every skill with Effect Stones and survive the hellspawn invasion in Final Ending's pixel ARPG-JRPG hybrid.",
+    "badges": [
+      {
+        "label": "Release",
+        "value": "2027 (Steam)"
+      },
+      {
+        "label": "Demo",
+        "value": "Coming Soon (Free)"
+      },
+      {
+        "auto": "pages"
+      },
+      {
+        "auto": "updated"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "Release & Demo",
+        "url": "/release-date-and-platforms/"
+      },
+      {
+        "label": "Effect Stones",
+        "url": "/effect-stones/"
+      },
+      {
+        "label": "Progression & Passives",
+        "url": "/character-progression/"
+      },
+      {
+        "label": "PC Requirements",
+        "url": "/pc-requirements/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "start",
+      "label": "Start Here",
+      "blurb": "2027 release window, free Steam Demo status, beginner guide, updates, and official links.",
+      "image": "assets/steam/ss-2.jpg"
+    },
+    {
+      "id": "systems",
+      "label": "Skills & Effect Stones",
+      "blurb": "Elemental, Form, and Enhancement Stones plus elemental combat synergies.",
+      "image": "assets/steam/ss-3.jpg"
+    },
+    {
+      "id": "builds",
+      "label": "Progression & Gear",
+      "blurb": "Strength, Dexterity, Intelligence, Root & Branch passives, loot, and build planning.",
+      "image": "assets/steam/ss-4.jpg"
+    },
+    {
+      "id": "tech",
+      "label": "Controls, Specs & FAQ",
+      "blurb": "PC system requirements, 8 languages, accessibility options, and pre-launch FAQ.",
+      "image": "assets/steam/ss-5.jpg"
+    }
+  ],
+  "home": {
+    "popular": [
+      "/release-date-and-platforms/",
+      "/demo-guide/",
+      "/beginner-guide/",
+      "/effect-stones/",
+      "/elemental-synergies/",
+      "/character-progression/",
+      "/weapons-armor-and-loot/",
+      "/builds-and-playstyles/",
+      "/controls-and-accessibility/",
+      "/pc-requirements/"
+    ]
+  },
+  "autolink": {
+    "enabled": true,
+    "max": 8,
+    "exclude": [
+      "Steam",
+      "Windows"
+    ]
+  }
+}

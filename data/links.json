@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "label": "Battle at the End of the World on Steam (AppID 3515520)",
+      "url": "https://store.steampowered.com/app/3515520/Battle_at_the_End_of_the_World/",
+      "note": "Official Steam store page with screenshots, trailer, system requirements, and wishlist button.",
+      "official": true
+    },
+    {
+      "label": "Battle at the End of the World Demo on Steam (AppID 5853530)",
+      "url": "https://store.steampowered.com/app/5853530/",
+      "note": "Official free standalone Steam Demo listing (currently marked Coming soon).",
+      "official": true
+    },
+    {
+      "label": "Steam Community Hub & Announcements",
+      "url": "https://steamcommunity.com/app/3515520",
+      "note": "Official Steam discussions, screenshots, and future developer patch notes.",
+      "official": true
+    },
+    {
+      "label": "Final Ending Official Website",
+      "url": "https://finalending.my.canva.site/",
+      "note": "Official developer landing page and contact address (finalendingdev@gmail.com).",
+      "official": true
+    }
+  ]
+}

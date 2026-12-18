@@ -1,0 +1,120 @@
+{
+ "pages": [
+  {
+   "url": "/",
+   "type": "home",
+   "words": 495,
+   "links": 10,
+   "tables": 0
+  },
+  {
+   "url": "/release-date-and-platforms/",
+   "type": "guide",
+   "words": 405,
+   "links": 9,
+   "tables": 1
+  },
+  {
+   "url": "/demo-guide/",
+   "type": "guide",
+   "words": 404,
+   "links": 11,
+   "tables": 1
+  },
+  {
+   "url": "/beginner-guide/",
+   "type": "guide",
+   "words": 382,
+   "links": 5,
+   "tables": 0
+  },
+  {
+   "url": "/updates/",
+   "type": "updates",
+   "words": 277,
+   "links": 8,
+   "tables": 1
+  },
+  {
+   "url": "/links/",
+   "type": "links",
+   "words": 275,
+   "links": 6,
+   "tables": 0
+  },
+  {
+   "url": "/effect-stones/",
+   "type": "hub",
+   "words": 318,
+   "links": 6,
+   "tables": 1
+  },
+  {
+   "url": "/elemental-synergies/",
+   "type": "guide",
+   "words": 391,
+   "links": 6,
+   "tables": 0
+  },
+  {
+   "url": "/character-progression/",
+   "type": "hub",
+   "words": 315,
+   "links": 5,
+   "tables": 1
+  },
+  {
+   "url": "/weapons-armor-and-loot/",
+   "type": "guide",
+   "words": 330,
+   "links": 8,
+   "tables": 1
+  },
+  {
+   "url": "/builds-and-playstyles/",
+   "type": "guide",
+   "words": 352,
+   "links": 8,
+   "tables": 0
+  },
+  {
+   "url": "/controls-and-accessibility/",
+   "type": "guide",
+   "words": 298,
+   "links": 7,
+   "tables": 2
+  },
+  {
+   "url": "/pc-requirements/",
+   "type": "guide",
+   "words": 377,
+   "links": 6,
+   "tables": 1
+  },
+  {
+   "url": "/faq/",
+   "type": "guide",
+   "words": 316,
+   "links": 8,
+   "tables": 0
+  },
+  {
+   "url": "/privacy/",
+   "type": "legal",
+   "words": 130,
+   "links": 0,
+   "tables": 0
+  },
+  {
+   "url": "/terms/",
+   "type": "legal",
+   "words": 101,
+   "links": 0,
+   "tables": 0
+  }
+ ],
+ "planned_not_written": [],
+ "warnings": [
+  "/controls-and-accessibility/: 298 words (aim for 400 to 900)"
+ ]
+}

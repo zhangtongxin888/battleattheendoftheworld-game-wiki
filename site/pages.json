@@ -1,0 +1,182 @@
+[
+  {
+    "url": "/",
+    "type": "home",
+    "query": [
+      "Battle at the End of the World",
+      "Battle at the End of the World wiki",
+      "Battle at the End of the World guide"
+    ]
+  },
+  {
+    "url": "/release-date-and-platforms/",
+    "type": "guide",
+    "section": "start",
+    "nav": "Release & Platforms",
+    "aliases": [
+      "release date",
+      "2027"
+    ],
+    "query": [
+      "Battle at the End of the World release date",
+      "Battle at the End of the World platforms"
+    ]
+  },
+  {
+    "url": "/demo-guide/",
+    "type": "guide",
+    "section": "start",
+    "nav": "Demo Guide",
+    "aliases": [
+      "Steam Demo",
+      "free demo"
+    ],
+    "query": [
+      "Battle at the End of the World demo",
+      "Battle at the End of the World demo release date"
+    ]
+  },
+  {
+    "url": "/beginner-guide/",
+    "type": "guide",
+    "section": "start",
+    "nav": "Beginner Guide",
+    "query": [
+      "Battle at the End of the World beginner guide",
+      "how to play Battle at the End of the World"
+    ]
+  },
+  {
+    "url": "/updates/",
+    "type": "updates",
+    "section": "start",
+    "nav": "Updates",
+    "query": [
+      "Battle at the End of the World updates",
+      "Battle at the End of the World news"
+    ]
+  },
+  {
+    "url": "/links/",
+    "type": "links",
+    "section": "start",
+    "nav": "Official Links",
+    "query": [
+      "Battle at the End of the World Steam",
+      "Final Ending website"
+    ]
+  },
+  {
+    "url": "/effect-stones/",
+    "type": "hub",
+    "section": "systems",
+    "nav": "Effect Stones",
+    "aliases": [
+      "Elemental Stones",
+      "Form Stones",
+      "Enhancement Stones"
+    ],
+    "query": [
+      "Battle at the End of the World Effect Stones",
+      "Battle at the End of the World skills"
+    ]
+  },
+  {
+    "url": "/elemental-synergies/",
+    "type": "guide",
+    "section": "systems",
+    "nav": "Elemental Synergies",
+    "aliases": [
+      "elemental combinations"
+    ],
+    "query": [
+      "Battle at the End of the World elemental synergies",
+      "Battle at the End of the World skill combinations"
+    ]
+  },
+  {
+    "url": "/character-progression/",
+    "type": "hub",
+    "section": "builds",
+    "nav": "Attributes & Passives",
+    "aliases": [
+      "Root and Branch Passives",
+      "Core Attributes"
+    ],
+    "query": [
+      "Battle at the End of the World passives",
+      "Battle at the End of the World attributes"
+    ]
+  },
+  {
+    "url": "/weapons-armor-and-loot/",
+    "type": "guide",
+    "section": "builds",
+    "nav": "Gear & Loot",
+    "aliases": [
+      "Weapons, Armor, and Equipment"
+    ],
+    "query": [
+      "Battle at the End of the World weapons",
+      "Battle at the End of the World loot"
+    ]
+  },
+  {
+    "url": "/builds-and-playstyles/",
+    "type": "guide",
+    "section": "builds",
+    "nav": "Builds & Playstyles",
+    "query": [
+      "Battle at the End of the World builds",
+      "Battle at the End of the World best build"
+    ]
+  },
+  {
+    "url": "/controls-and-accessibility/",
+    "type": "guide",
+    "section": "tech",
+    "nav": "Controls & Accessibility",
+    "aliases": [
+      "controller support",
+      "Playable without Timed Input"
+    ],
+    "query": [
+      "Battle at the End of the World controller support",
+      "Battle at the End of the World accessibility"
+    ]
+  },
+  {
+    "url": "/pc-requirements/",
+    "type": "guide",
+    "section": "tech",
+    "nav": "PC Requirements",
+    "aliases": [
+      "system requirements",
+      "Steam Deck"
+    ],
+    "query": [
+      "Battle at the End of the World system requirements",
+      "Battle at the End of the World PC specs"
+    ]
+  },
+  {
+    "url": "/faq/",
+    "type": "guide",
+    "section": "tech",
+    "nav": "FAQ",
+    "query": [
+      "Battle at the End of the World FAQ",
+      "is Battle at the End of the World multiplayer"
+    ]
+  },
+  {
+    "url": "/privacy/",
+    "type": "legal",
+    "nav": "Privacy"
+  },
+  {
+    "url": "/terms/",
+    "type": "legal",
+    "nav": "Terms"
+  }
+]

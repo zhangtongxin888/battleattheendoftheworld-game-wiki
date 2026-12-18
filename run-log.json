@@ -1,0 +1,16 @@
+{
+  "domain": "battleattheendoftheworld-game.wiki",
+  "game": "Battle at the End of the World",
+  "platform": "Steam",
+  "steam_appid": 3515520,
+  "demo_appid": 5853530,
+  "toolkit": "game-wiki-site-builder 0.2.0",
+  "launch_flow": "上站流程 1.0.0",
+  "runner": "上站 (Grok Bot executor)",
+  "ad_group": "D3",
+  "started_at": "2026-12-17T19:36:00-05:00",
+  "built_at": "2026-12-17T19:42:00-05:00",
+  "pages_sitemap": 16,
+  "check_py": "通过",
+  "notes": "Pre-launch dark-fantasy pixel ARPG-JRPG wiki; strictly ad-free on launch per D3 experiment group."
+}

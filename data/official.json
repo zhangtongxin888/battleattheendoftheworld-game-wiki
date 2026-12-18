@@ -1,0 +1,342 @@
+{
+  "main": {
+    "type": "game",
+    "name": "Battle at the End of the World",
+    "steam_appid": 3515520,
+    "required_age": 0,
+    "is_free": false,
+    "controller_support": "full",
+    "detailed_description": "<h2 class=\"bb_tag\" >Battle at the End of the World</h2><p class=\"bb_paragraph\" ><strong>As a survivor of the hellspawn invasion, you journey to a land yet untouched by their presence. With the invasion looming and the world falling into ruin, you must prepare for the horrors to come. Venture into unfamiliar lands, grow stronger, and fight to survive as the world draws closer to its end.</strong></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/extras/1f6069f7ebd44b265377cc9b0c42678e.poster.avif?t=1797469495\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/extras/1f6069f7ebd44b265377cc9b0c42678e.webm?t=1797469495\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/extras/1f6069f7ebd44b265377cc9b0c42678e.mp4?t=1797469495\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Customize Your Skills</h2><p class=\"bb_paragraph\" ><strong>Your skills are not fixed. Shape them to fight your way.</strong></p><p class=\"bb_paragraph\" >Discover <strong>Effect Stones</strong> that allow you to modify individual skills, changing how they function and creating new possibilities in combat.</p><p class=\"bb_paragraph\" >Combine <strong>Elemental, Form, and Enhancement Stones</strong> to transform skill properties, enhance their effects, and discover powerful elemental synergies.</p><p class=\"bb_paragraph\" >Experiment with different combinations, discover rarer and more powerful stones, and continuously evolve your skills as you venture deeper into the world.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/extras/d443a0833319921b0de7e59c3db844a5.poster.avif?t=1797469495\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/extras/d443a0833319921b0de7e59c3db844a5.webm?t=1797469495\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/extras/d443a0833319921b0de7e59c3db844a5.mp4?t=1797469495\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Shape Your Character</h2><p class=\"bb_paragraph\" ><strong>Develop your character through multiple layers of progression and customization.</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Weapons, Armor, and Equipment:</strong> Discover gear with different stats and rarities to strengthen and specialize your character.</p></li><li><p class=\"bb_paragraph\" ><strong>Elemental Synergies:</strong> Experiment with elemental combinations to unlock unique effects and combat possibilities.</p></li><li><p class=\"bb_paragraph\" ><strong>Root and Branch Passives:</strong> Explore two distinct passive progression systems that offer meaningful choices and powerful specializations.</p></li><li><p class=\"bb_paragraph\" ><strong>Core Attributes:</strong> Invest in Strength, Dexterity, and Intelligence to develop your character's abilities.</p></li><li><p class=\"bb_paragraph\" ><strong>Loot and Upgrades:</strong> Gather valuable items, materials, and upgrades as you explore the world.</p></li></ul><p class=\"bb_paragraph\" >Combine these systems to create different builds, experiment with new strategies, and develop a character that suits the way you want to play.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/extras/19b57c55e8d4adfdb8180c5de60d7072.poster.avif?t=1797469495\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/extras/19b57c55e8d4adfdb8180c5de60d7072.webm?t=1797469495\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/extras/19b57c55e8d4adfdb8180c5de60d7072.mp4?t=1797469495\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Survive What Remains</h2><p class=\"bb_paragraph\" ><strong>The world is already ending.</strong></p><p class=\"bb_paragraph\" >You are not setting out to save a peaceful kingdom or reclaim a glorious past.</p><p class=\"bb_paragraph\" >That world is gone.</p><p class=\"bb_paragraph\" >Your homeland has fallen. The invasion continues, and what remains of civilization is slowly being consumed.</p><p class=\"bb_paragraph\" >There is only one path left.</p><p class=\"bb_paragraph\" ><strong>Forward.</strong></p>",
+    "about_the_game": "<h2 class=\"bb_tag\" >Battle at the End of the World</h2><p class=\"bb_paragraph\" ><strong>As a survivor of the hellspawn invasion, you journey to a land yet untouched by their presence. With the invasion looming and the world falling into ruin, you must prepare for the horrors to come. Venture into unfamiliar lands, grow stronger, and fight to survive as the world draws closer to its end.</strong></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/extras/1f6069f7ebd44b265377cc9b0c42678e.poster.avif?t=1797469495\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/extras/1f6069f7ebd44b265377cc9b0c42678e.webm?t=1797469495\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/extras/1f6069f7ebd44b265377cc9b0c42678e.mp4?t=1797469495\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Customize Your Skills</h2><p class=\"bb_paragraph\" ><strong>Your skills are not fixed. Shape them to fight your way.</strong></p><p class=\"bb_paragraph\" >Discover <strong>Effect Stones</strong> that allow you to modify individual skills, changing how they function and creating new possibilities in combat.</p><p class=\"bb_paragraph\" >Combine <strong>Elemental, Form, and Enhancement Stones</strong> to transform skill properties, enhance their effects, and discover powerful elemental synergies.</p><p class=\"bb_paragraph\" >Experiment with different combinations, discover rarer and more powerful stones, and continuously evolve your skills as you venture deeper into the world.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/extras/d443a0833319921b0de7e59c3db844a5.poster.avif?t=1797469495\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/extras/d443a0833319921b0de7e59c3db844a5.webm?t=1797469495\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/extras/d443a0833319921b0de7e59c3db844a5.mp4?t=1797469495\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Shape Your Character</h2><p class=\"bb_paragraph\" ><strong>Develop your character through multiple layers of progression and customization.</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Weapons, Armor, and Equipment:</strong> Discover gear with different stats and rarities to strengthen and specialize your character.</p></li><li><p class=\"bb_paragraph\" ><strong>Elemental Synergies:</strong> Experiment with elemental combinations to unlock unique effects and combat possibilities.</p></li><li><p class=\"bb_paragraph\" ><strong>Root and Branch Passives:</strong> Explore two distinct passive progression systems that offer meaningful choices and powerful specializations.</p></li><li><p class=\"bb_paragraph\" ><strong>Core Attributes:</strong> Invest in Strength, Dexterity, and Intelligence to develop your character's abilities.</p></li><li><p class=\"bb_paragraph\" ><strong>Loot and Upgrades:</strong> Gather valuable items, materials, and upgrades as you explore the world.</p></li></ul><p class=\"bb_paragraph\" >Combine these systems to create different builds, experiment with new strategies, and develop a character that suits the way you want to play.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/extras/19b57c55e8d4adfdb8180c5de60d7072.poster.avif?t=1797469495\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/extras/19b57c55e8d4adfdb8180c5de60d7072.webm?t=1797469495\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/extras/19b57c55e8d4adfdb8180c5de60d7072.mp4?t=1797469495\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Survive What Remains</h2><p class=\"bb_paragraph\" ><strong>The world is already ending.</strong></p><p class=\"bb_paragraph\" >You are not setting out to save a peaceful kingdom or reclaim a glorious past.</p><p class=\"bb_paragraph\" >That world is gone.</p><p class=\"bb_paragraph\" >Your homeland has fallen. The invasion continues, and what remains of civilization is slowly being consumed.</p><p class=\"bb_paragraph\" >There is only one path left.</p><p class=\"bb_paragraph\" ><strong>Forward.</strong></p>",
+    "short_description": "A dark-fantasy pixel action RPG blending ARPG and JRPG elements. Master fast-paced combat, gather powerful loot, and explore extensive skill customization to forge your own path through a world falling to monsters.",
+    "supported_languages": "English, French, German, Spanish - Spain, Japanese, Korean, Simplified Chinese, Traditional Chinese",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/8b677dd32491653fd98a65b55f6dadf2e9536785/header.jpg?t=1797469495",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/bf5fee2142fd0e5cb8a75d64a70693cdbf35fb1f/capsule_231x87.jpg?t=1797469495",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/bf5fee2142fd0e5cb8a75d64a70693cdbf35fb1f/capsule_184x69.jpg?t=1797469495",
+    "website": "https://finalending.my.canva.site/",
+    "pc_requirements": {
+      "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 64-bit<br></li><li><strong>Processor:</strong> Intel Core i3-6100 / AMD Ryzen 3 1200 or equivalent<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 750 Ti / AMD Radeon R7 360 or equivalent<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 2 GB available space<br></li><li><strong>Sound Card:</strong> DirectX-compatible sound card<br></li><li><strong>Additional Notes:</strong> Requires a 64-bit processor and operating system</li></ul>",
+      "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10/11 64-bit<br></li><li><strong>Processor:</strong> Intel Core i5-6500 / AMD Ryzen 3 3100 or equivalent<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 1050 / AMD Radeon RX 560 or equivalent<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 2 GB available space<br></li><li><strong>Sound Card:</strong> DirectX-compatible sound card<br></li><li><strong>Additional Notes:</strong> Requires a 64-bit processor and operating system</li></ul>"
+    },
+    "mac_requirements": {
+      "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> macOS 12 Monterey<br></li><li><strong>Processor:</strong> Apple M1 or Intel Core i5<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> Integrated graphics<br></li><li><strong>Storage:</strong> 2 GB available space<br></li><li><strong>Sound Card:</strong> Standard audio device<br></li><li><strong>Additional Notes:</strong> 64-bit processor and operating system</li></ul>",
+      "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> macOS 13 Ventura or later<br></li><li><strong>Processor:</strong> Apple M1 or better<br></li><li><strong>Memory:</strong> 8 MB RAM<br></li><li><strong>Graphics:</strong> Apple M1 integrated graphics or better<br></li><li><strong>Storage:</strong> 2 GB available space<br></li><li><strong>Sound Card:</strong> Standard audio device<br></li><li><strong>Additional Notes:</strong> 64-bit processor and operating system</li></ul>"
+    },
+    "linux_requirements": {
+      "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Ubuntu 22.04 64-bit / SteamOS 3<br></li><li><strong>Processor:</strong> Intel Core i3 or AMD equivalent<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> Vulkan-compatible integrated or dedicated GPU<br></li><li><strong>Storage:</strong> 2 GB available space<br></li><li><strong>Sound Card:</strong> Standard audio device<br></li><li><strong>Additional Notes:</strong> 64-bit processor and operating system</li></ul>",
+      "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Ubuntu 24.04 64-bit / SteamOS 3<br></li><li><strong>Processor:</strong> Intel Core i5 or AMD Ryzen equivalent<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> Vulkan-compatible dedicated GPU<br></li><li><strong>Storage:</strong> 2 GB available space<br></li><li><strong>Sound Card:</strong> Standard audio device<br></li><li><strong>Additional Notes:</strong> 64-bit processor and operating system</li></ul>"
+    },
+    "developers": [
+      "Final Ending"
+    ],
+    "publishers": [
+      "Final Ending"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      {
+        "id": 2,
+        "description": "Single-player"
+      },
+      {
+        "id": 22,
+        "description": "Steam Achievements"
+      },
+      {
+        "id": 28,
+        "description": "Full controller support"
+      },
+      {
+        "id": 13,
+        "description": "Captions available"
+      },
+      {
+        "id": 68,
+        "description": "Custom Volume Controls"
+      },
+      {
+        "id": 60,
+        "description": "Gamepad Recommended"
+      },
+      {
+        "id": 75,
+        "description": "Keyboard Only Option"
+      },
+      {
+        "id": 76,
+        "description": "Mouse Only Option"
+      },
+      {
+        "id": 74,
+        "description": "Playable without Timed Input"
+      },
+      {
+        "id": 65,
+        "description": "Subtitle Options"
+      },
+      {
+        "id": 23,
+        "description": "Steam Cloud"
+      },
+      {
+        "id": 62,
+        "description": "Family Sharing"
+      }
+    ],
+    "genres": [
+      {
+        "id": "1",
+        "description": "Action"
+      },
+      {
+        "id": "25",
+        "description": "Adventure"
+      },
+      {
+        "id": "3",
+        "description": "RPG"
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 0,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/1107dbe8da2952add6f1dd1c0682d23fde9295b2/ss_1107dbe8da2952add6f1dd1c0682d23fde9295b2.600x338.jpg?t=1797469495",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/1107dbe8da2952add6f1dd1c0682d23fde9295b2/ss_1107dbe8da2952add6f1dd1c0682d23fde9295b2.1920x1080.jpg?t=1797469495"
+      },
+      {
+        "id": 1,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/695424ff86bf3068c0d0af58d471af0d9ee8ebd6/ss_695424ff86bf3068c0d0af58d471af0d9ee8ebd6.600x338.jpg?t=1797469495",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/695424ff86bf3068c0d0af58d471af0d9ee8ebd6/ss_695424ff86bf3068c0d0af58d471af0d9ee8ebd6.1920x1080.jpg?t=1797469495"
+      },
+      {
+        "id": 2,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/f2366d35768c9c1222a91c1d406d094577d5375d/ss_f2366d35768c9c1222a91c1d406d094577d5375d.600x338.jpg?t=1797469495",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/f2366d35768c9c1222a91c1d406d094577d5375d/ss_f2366d35768c9c1222a91c1d406d094577d5375d.1920x1080.jpg?t=1797469495"
+      },
+      {
+        "id": 3,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/1275b702b3a1ccd2225528e1d097c8ff293367d0/ss_1275b702b3a1ccd2225528e1d097c8ff293367d0.600x338.jpg?t=1797469495",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/1275b702b3a1ccd2225528e1d097c8ff293367d0/ss_1275b702b3a1ccd2225528e1d097c8ff293367d0.1920x1080.jpg?t=1797469495"
+      },
+      {
+        "id": 4,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/3bdda84bb348b55568dc70beed9457c1a74c175a/ss_3bdda84bb348b55568dc70beed9457c1a74c175a.600x338.jpg?t=1797469495",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/3bdda84bb348b55568dc70beed9457c1a74c175a/ss_3bdda84bb348b55568dc70beed9457c1a74c175a.1920x1080.jpg?t=1797469495"
+      },
+      {
+        "id": 5,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/04b2b8459d79a4b6ca780b7243f8a4d510fa2341/ss_04b2b8459d79a4b6ca780b7243f8a4d510fa2341.600x338.jpg?t=1797469495",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/04b2b8459d79a4b6ca780b7243f8a4d510fa2341/ss_04b2b8459d79a4b6ca780b7243f8a4d510fa2341.1920x1080.jpg?t=1797469495"
+      },
+      {
+        "id": 6,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/069fd5e768fba64e83a864087de880073806da94/ss_069fd5e768fba64e83a864087de880073806da94.600x338.jpg?t=1797469495",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/069fd5e768fba64e83a864087de880073806da94/ss_069fd5e768fba64e83a864087de880073806da94.1920x1080.jpg?t=1797469495"
+      },
+      {
+        "id": 7,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/abb2f085f8bad1c0935d4ea3892ced7f774f0080/ss_abb2f085f8bad1c0935d4ea3892ced7f774f0080.600x338.jpg?t=1797469495",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/abb2f085f8bad1c0935d4ea3892ced7f774f0080/ss_abb2f085f8bad1c0935d4ea3892ced7f774f0080.1920x1080.jpg?t=1797469495"
+      },
+      {
+        "id": 8,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/e63e6b977749453e76b73263d1852f9ff8e1f074/ss_e63e6b977749453e76b73263d1852f9ff8e1f074.600x338.jpg?t=1797469495",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/e63e6b977749453e76b73263d1852f9ff8e1f074/ss_e63e6b977749453e76b73263d1852f9ff8e1f074.1920x1080.jpg?t=1797469495"
+      }
+    ],
+    "movies": [
+      {
+        "id": 257536076,
+        "name": "Announcement Trailer",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257536076/200c339afa643f057da2a82a09f05df83a5af16e/movie_600x337.jpg?t=1797291129",
+        "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/3515520/1798281839/756ebc9bc68448317a6722c4afa2a45012839b84/1797290892/dash_av1.mpd?t=1797291129",
+        "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/3515520/1798281839/756ebc9bc68448317a6722c4afa2a45012839b84/1797290892/dash_h264.mpd?t=1797291129",
+        "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/3515520/1798281839/756ebc9bc68448317a6722c4afa2a45012839b84/1797290892/hls_264_master.m3u8?t=1797291129",
+        "highlight": true
+      }
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "2027"
+    },
+    "support_info": {
+      "url": "https://finalending.my.canva.site/",
+      "email": "finalendingdev@gmail.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3515520?t=1797469495",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3515520/3951121af053fc3d5db9d56cea74d567524ba1ec/page_bg_raw.jpg?t=1797469495",
+    "content_descriptors": {
+      "ids": [
+        2,
+        5
+      ],
+      "notes": "This game contains fantasy violence and dark fantasy themes. Players engage in combat against monsters, undead creatures, and other hostile enemies using melee weapons, magic, and various combat abilities.\n\nCombat includes weapon strikes, magical explosions, and enemy death animations presented in a 2D pixel-art style. The game also features dark environments, ruined settlements, and themes of death, destruction, and a world overrun by monsters."
+    },
+    "ratings": {
+      "dejus": {
+        "rating_generated": "1",
+        "rating": "14",
+        "required_age": "14",
+        "banned": "0",
+        "use_age_gate": "0",
+        "descriptors": "Viol\u00eancia"
+      },
+      "steam_germany": {
+        "rating_generated": "1",
+        "rating": "16",
+        "required_age": "16",
+        "banned": "0",
+        "use_age_gate": "0",
+        "descriptors": "Drastische Gewalt"
+      }
+    }
+  },
+  "demo": {
+    "type": "demo",
+    "name": "Battle at the End of the World Demo",
+    "steam_appid": 5853530,
+    "required_age": 0,
+    "is_free": true,
+    "controller_support": "full",
+    "detailed_description": "",
+    "about_the_game": "",
+    "short_description": "",
+    "fullgame": {
+      "appid": "3515520",
+      "name": "Battle at the End of the World"
+    },
+    "supported_languages": "English, French, German, Spanish - Spain, Japanese, Korean, Simplified Chinese, Traditional Chinese",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5853530/ffbf2d5a17b86a23d973f850607cdafc05a5ea2b/header.jpg?t=1797469391",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5853530/dec63dd0540b24f79f7dfb71e306305a832c457f/capsule_231x87.jpg?t=1797469391",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5853530/dec63dd0540b24f79f7dfb71e306305a832c457f/capsule_184x69.jpg?t=1797469391",
+    "website": "https://finalending.my.canva.site/",
+    "pc_requirements": {
+      "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 64-bit<br></li><li><strong>Processor:</strong> Intel Core i3-6100 / AMD Ryzen 3 1200 or equivalent<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 750 Ti / AMD Radeon R7 360 or equivalent<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 2 GB available space<br></li><li><strong>Sound Card:</strong> DirectX-compatible sound card<br></li><li><strong>Additional Notes:</strong> Requires a 64-bit processor and operating system</li></ul>",
+      "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>"
+    },
+    "mac_requirements": {
+      "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+      "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+    },
+    "linux_requirements": {
+      "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+      "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+    },
+    "developers": [
+      "Final Ending"
+    ],
+    "publishers": [
+      "Final Ending"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      {
+        "id": 2,
+        "description": "Single-player"
+      },
+      {
+        "id": 10,
+        "description": "Game demo"
+      },
+      {
+        "id": 22,
+        "description": "Steam Achievements"
+      },
+      {
+        "id": 28,
+        "description": "Full controller support"
+      },
+      {
+        "id": 13,
+        "description": "Captions available"
+      },
+      {
+        "id": 68,
+        "description": "Custom Volume Controls"
+      },
+      {
+        "id": 60,
+        "description": "Gamepad Recommended"
+      },
+      {
+        "id": 75,
+        "description": "Keyboard Only Option"
+      },
+      {
+        "id": 76,
+        "description": "Mouse Only Option"
+      },
+      {
+        "id": 74,
+        "description": "Playable without Timed Input"
+      },
+      {
+        "id": 65,
+        "description": "Subtitle Options"
+      },
+      {
+        "id": 23,
+        "description": "Steam Cloud"
+      }
+    ],
+    "genres": [
+      {
+        "id": "1",
+        "description": "Action"
+      },
+      {
+        "id": "25",
+        "description": "Adventure"
+      },
+      {
+        "id": "3",
+        "description": "RPG"
+      }
+    ],
+    "release_date": {
+      "coming_soon": true,
+      "date": "Coming soon"
+    },
+    "support_info": {
+      "url": "https://finalending.my.canva.site/",
+      "email": "finalendingdev@gmail.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5853530?t=1797469391",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5853530?t=1797469391",
+    "content_descriptors": {
+      "ids": [
+        2,
+        5
+      ],
+      "notes": "This game contains fantasy violence and dark fantasy themes. Players engage in combat against monsters, undead creatures, and other hostile enemies using melee weapons, magic, and various combat abilities.\n\nCombat includes weapon strikes, magical explosions, and enemy death animations presented in a 2D pixel-art style. The game also features dark environments, ruined settlements, and themes of death, destruction, and a world overrun by monsters."
+    },
+    "ratings": {
+      "dejus": {
+        "rating_generated": "1",
+        "rating": "14",
+        "required_age": "14",
+        "banned": "0",
+        "use_age_gate": "0",
+        "descriptors": "Viol\u00eancia"
+      },
+      "steam_germany": {
+        "rating_generated": "1",
+        "rating": "16",
+        "required_age": "16",
+        "banned": "0",
+        "use_age_gate": "0",
+        "descriptors": "Drastische Gewalt"
+      }
+    }
+  }
+}
